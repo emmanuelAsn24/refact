@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Forfait Basic — Pricing</title>
+	<style>
+		/* Style minimal et corrections */
+		:root{
+			--card-width: 320px;
+			--card-bg: #ffffff;
+			--accent: #0074d9;
+			--accent-dark: #005bb5;
+		}
+
+		body{
+			font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+			background: #f6f7fb;
+			margin: 0;
+			padding: 24px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			min-height: 100vh;
+		}
+
+		.pricing {
+			width: 100%;
+			max-width: var(--card-width);
+			margin: 0 auto;
+			background-color: var(--card-bg);
+			box-shadow: 0 0 10px rgba(0,0,0,0.08);
+			padding: 18px;
+			text-align: left;
+			border-radius: 8px;
+			box-sizing: border-box;
+		}
+
+		.title {
+			font-size: 22px;
+			font-weight: 700;
+			margin: 0 0 8px 0;
+		}
+
+		.price {
+			font-size: 18px;
+			color: green;
+			margin: 0 0 12px 0;
+		}
+
+		.features {
+			list-style: none;
+			padding-left: 0;
+			margin: 0 0 12px 0;
+		}
+
+		.features li {
+			padding: 8px 0;
+			border-bottom: 1px solid #eee;
+			font-size: 14px;
+		}
+
+		.btn {
+			background: var(--accent);
+			color: white;
+			padding: 10px 20px;
+			border: none;
+			margin-top: 10px;
+			border-radius: 4px;
+			cursor: pointer;
+			font-size: 15px;
+		}
+
+		.btn:hover,
+		.btn:focus {
+			background: var(--accent-dark);
+			outline: none;
+		}
+
+		/* petite amélioration responsive */
+		@media (max-width: 360px){
+			.pricing{ padding: 14px; }
+			.title{ font-size: 18px }
+		}
+	</style>
+</head>
+<body>
+
+	<main>
+		<section class="pricing" aria-labelledby="plan-title">
+			<h2 id="plan-title" class="title">Basic Plan</h2>
+			<p class="price">$9.99 / month</p>
+
+			<ul class="features">
+				<li>1 GB Storage</li>
+				<li>Basic Support</li>
+				<li>All Core Features</li>
+			</ul>
+
+			<button class="btn" type="button" aria-label="Start a free trial for the Basic Plan">Start Trial</button>
+		</section>
+	</main>
+
+</body>
+</html>
